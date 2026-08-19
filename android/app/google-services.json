@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "558166710897",
+    "project_id": "dinar-1e342",
+    "storage_bucket": "dinar-1e342.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:558166710897:android:bc4a37c4c2b92caa5dd9d0",
+        "android_client_info": {
+          "package_name": "com.example.learning_management_system"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "558166710897-mlnllattv003d8khpstsapadsn3npjeg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDtCaYHTi1bMosXwRCje-IzBKxG7jFfv4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "558166710897-mlnllattv003d8khpstsapadsn3npjeg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "558166710897-vnp4vp0q29ac78no7j6ij9jhp7htnbr6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.learningManagementSystem"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
